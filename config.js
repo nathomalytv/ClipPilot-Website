@@ -1,1 +1,1 @@
-window.CLIPPILOT_RELEASE = { published: false, url: 'https://github.com/nathomalytv/ClipPilot-Releases/releases/download/v0.9.8.2-beta/ClipPilotSetup.exe' };
+window.CLIPPILOT_RELEASE = { published: true, url: 'https://github.com/nathomalytv/ClipPilot-Releases/releases/download/v0.9.8.2-beta/ClipPilotSetup.exe' };
